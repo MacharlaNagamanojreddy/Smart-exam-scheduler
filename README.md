@@ -18,6 +18,10 @@ A full-stack platform for generating conflict-free university exam timetables us
   <img src="https://img.shields.io/badge/Deployment-Docker-blue?style=flat-square" />
 </p>
 
+<p align="center">
+  <a href="#why-this-project">Why</a> · <a href="#core-features">Features</a> · <a href="#architecture">Architecture</a> · <a href="#quick-start-recommended">Quick start</a> · <a href="#environment-variables">Environment</a>
+</p>
+
 ---
 
 ## Why This Project
