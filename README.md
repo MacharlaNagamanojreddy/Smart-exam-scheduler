@@ -353,3 +353,7 @@ lsof -ti :3000 | xargs kill -9
 **Macharla Naga Manoj Reddy**
 
 If this project helped you, consider starring the repository.
+
+## License
+
+Released under the [MIT License](LICENSE). Copyright (c) 2026 Macharla Naga Manoj Reddy.
